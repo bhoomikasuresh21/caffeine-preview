@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Caffeine</title>
+  <meta name="description" content="We craft coffee with purpose. Meet the people, the beans and the four-step craft behind every cup at Caffeine.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/lora.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="page-about" data-page="about">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Caffeine home">Caffeine<span class="brand__dot" aria-hidden="true"></span></a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <a href="index.html" data-nav="home">Home</a>
+        <a href="shop.html" data-nav="shop">Shop</a>
+        <a href="about.html" data-nav="about" class="is-active" aria-current="page">About Us</a>
+        <a href="facilities.html" data-nav="facilities">Facilities</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="header-link" data-open-signin>Sign In</button>
+        <span class="header-divider" aria-hidden="true"></span>
+        <button type="button" class="icon-btn" data-open-search aria-label="Search coffees">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.2-3.2"/></svg>
+        </button>
+        <a class="icon-btn" href="cart.html" data-cart-link aria-label="Open cart, empty">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count is-zero" data-cart-count>0</span>
+        </a>
+        <button type="button" class="icon-btn menu-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= ABOUT HERO ================= -->
+    <section class="about-hero">
+      <div class="container about-grid">
+        <figure class="about-photo" data-reveal>
+          <img src="assets/images/barista-pour.jpg" alt="A Caffeine barista carefully pouring a hand-brewed coffee" width="800" height="920">
+          <figcaption class="about-photo__caption">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+            Hand-poured, one cup at a time — every morning since 2014.
+          </figcaption>
+        </figure>
+
+        <div class="about-copy" data-reveal>
+          <span class="eyebrow">Our story</span>
+          <h1>We Craft Coffee With Purpose</h1>
+          <p class="about-intro">Caffeine began in 2014 as a two-table cart outside a bookshop in Indiranagar. We had one grinder, a second-hand roaster and a stubborn belief that a cup of coffee could be more than a quick caffeine fix — it could be the best fifteen minutes of someone’s day.</p>
+          <p class="about-intro">Today we are a small café, a tiny roastery and a team of eleven people who genuinely care. We still buy our beans directly from growers in Chikmagalur and Coorg, still roast in small batches every Monday, and still greet most of our guests by name. This is what we mean by purpose.</p>
+
+          <!-- Interactive tabs — about.js handles clicks and arrow keys -->
+          <div class="about-tabs">
+            <div class="tab-list" role="tablist" aria-label="About Caffeine">
+              <button type="button" class="tab-button" role="tab" id="tab-mission" aria-controls="panel-mission" aria-selected="true" tabindex="0">Mission</button>
+              <button type="button" class="tab-button" role="tab" id="tab-vision" aria-controls="panel-vision" aria-selected="false" tabindex="-1">Vision</button>
+              <button type="button" class="tab-button" role="tab" id="tab-values" aria-controls="panel-values" aria-selected="false" tabindex="-1">Our Values</button>
+            </div>
+
+            <div class="tab-panel" role="tabpanel" id="panel-mission" aria-labelledby="tab-mission" tabindex="0">
+              <h3>Good coffee, made honestly</h3>
+              <p>Our mission is to serve exceptional coffee that is sourced fairly, roasted thoughtfully and brewed with care. We want every guest to feel welcome, whether they order a single espresso or settle in for an afternoon, and we want every farmer and partner in our supply chain to be better off for working with us.</p>
+            </div>
+
+            <div class="tab-panel" role="tabpanel" id="panel-vision" aria-labelledby="tab-vision" tabindex="0" hidden>
+              <h3>A neighbourhood table for everyone</h3>
+              <p>We imagine a city with a welcoming coffee room on every corner — places that slow people down, spark conversations and strengthen their communities. Our vision is for Caffeine to be a model for small, sustainable cafés that put people and quality ahead of speed and scale.</p>
+            </div>
+
+            <div class="tab-panel" role="tabpanel" id="panel-values" aria-labelledby="tab-values" tabindex="0" hidden>
+              <h3>The five things we refuse to compromise</h3>
+              <p><strong>Craft</strong> — we weigh, time and taste every batch. <strong>Fairness</strong> — we pay growers above market rates and publish our sourcing. <strong>Hospitality</strong> — everyone gets a warm welcome and a glass of water. <strong>Curiosity</strong> — we love learning and sharing what we discover. <strong>Care for the planet</strong> — compostable packaging, energy-efficient roasting and spent grounds given freely to local gardens.</p>
+            </div>
+          </div>
+
+          <ul class="about-stats" aria-label="Caffeine in numbers">
+            <li><strong>12+</strong><span>Years in Indiranagar</span></li>
+            <li><strong>7</strong><span>Partner coffee farms</span></li>
+            <li><strong>9</strong><span>Signature drinks</span></li>
+            <li><strong>100%</strong><span>Arabica beans</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= OUR CRAFT ================= -->
+    <section class="section craft-section" id="craft" aria-labelledby="craft-title">
+      <div class="container">
+        <div class="craft-intro" data-reveal>
+          <span class="eyebrow eyebrow--plain">The Caffeine craft</span>
+          <h2 id="craft-title">Take A Closer Look At Our Craft</h2>
+          <p>From sourcing to serving, every step matters. This is how we brew intention, care, and consistency into every cup.</p>
+        </div>
+
+        <div class="craft-grid">
+          <article class="craft-card" data-reveal>
+            <figure class="craft-card__photo">
+              <img src="assets/images/craft-sourcing.jpg" alt="Fresh coffee cherries and green beans ready for sourcing" width="600" height="480" loading="lazy">
+              <span class="craft-card__step">01</span>
+            </figure>
+            <div class="craft-card__body">
+              <h3>Sourcing</h3>
+              <p>We visit the estates we buy from in Chikmagalur and Coorg, tasting each harvest and choosing hand-picked Arabica lots that score 84 or above. Growers are paid above market rate before the beans ever leave the farm.</p>
+            </div>
+          </article>
+
+          <article class="craft-card" data-reveal>
+            <figure class="craft-card__photo">
+              <img src="assets/images/craft-roasting.jpg" alt="Freshly roasted coffee beans cooling in the roaster" width="600" height="480" loading="lazy">
+              <span class="craft-card__step">02</span>
+            </figure>
+            <div class="craft-card__body">
+              <h3>Roasting</h3>
+              <p>Every Monday our 5 kg drum roaster works through small, carefully logged batches. A light-medium profile keeps the floral notes bright, while a slightly longer development brings out caramel sweetness for milk drinks.</p>
+            </div>
+          </article>
+
+          <article class="craft-card" data-reveal>
+            <figure class="craft-card__photo">
+              <img src="assets/images/craft-grinding.jpg" alt="Coffee beans and a grinder ready for a fresh batch of coffee" width="600" height="480" loading="lazy">
+              <span class="craft-card__step">03</span>
+            </figure>
+            <div class="craft-card__body">
+              <h3>Grinding</h3>
+              <p>Coffee is ground to order, never in advance. Our burr grinder is calibrated every morning: coarse for slow pour-overs and cold brew, fine for the velvety crema of an espresso, and adjusted as the day’s humidity changes.</p>
+            </div>
+          </article>
+
+          <article class="craft-card" data-reveal>
+            <figure class="craft-card__photo">
+              <img src="assets/images/craft-brewing.jpg" alt="A barista finishing a hand-brewed coffee at the counter" width="600" height="480" loading="lazy">
+              <span class="craft-card__step">04</span>
+            </figure>
+            <div class="craft-card__body">
+              <h3>Brewing</h3>
+              <p>Every espresso is weighed to 18 grams and pulled to 36 grams in 27 seconds. Pour-overs bloom for 45 seconds before a slow spiral pour. The result is a cup that tastes as good on your hundredth visit as it did on your first.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="about-cta" data-reveal>
+          <div>
+            <h3>Thirsty for a taste of the craft?</h3>
+            <p>Each of our nine signature drinks is made with beans that pass through all four steps.</p>
+          </div>
+          <a class="btn btn--light" href="shop.html">Explore the menu
+            <svg class="btn__arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Caffeine home">Caffeine<span class="brand__dot" aria-hidden="true"></span></a>
+          <p>Small-batch roasted coffee, hand-poured with care and served in a room that feels like a second home.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="facilities.html">Facilities</a></li>
+            <li><a href="cart.html">Your Bag</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Visit us</h3>
+          <address class="footer-contact">
+            <span>24, Wood Street<br>Indiranagar, Bengaluru 560025</span>
+            <a href="tel:+918041234567">+91 80 4123 4567</a>
+            <a href="mailto:hello@caffeine.example">hello@caffeine.example</a>
+          </address>
+        </div>
+        <div>
+          <h3 class="footer-heading">Opening hours</h3>
+          <ul class="footer-links">
+            <li>Mon – Fri · 8 AM – 10 PM</li>
+            <li>Saturday · 9 AM – 11 PM</li>
+            <li>Sunday · 9 AM – 11 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2026</span> Caffeine. Brewed with care.</span>
+        <span>Demo project · <a href="assets/CREDITS.md">Image &amp; font credits</a> · No real payments are taken.</span>
+      </div>
+    </div>
+  </footer>
+
+  <noscript>
+    <p class="noscript">Caffeine’s menu, bag and checkout need JavaScript. Please enable JavaScript in your browser to order.</p>
+  </noscript>
+
+  <script src="js/utils.js"></script>
+  <script src="js/static-demo.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/cards.js"></script>
+  <script src="js/transitions.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/about.js"></script>
+  <script>
+    (function () {
+      var year = document.getElementById('footer-year');
+      if (year) year.textContent = String(new Date().getFullYear());
+    })();
+  </script>
+</body>
+</html>

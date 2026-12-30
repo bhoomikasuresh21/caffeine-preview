@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Details | Caffeine</title>
+  <meta name="description" content="Choose your size, temperature and quantity, then add your favourite Caffeine coffee to the bag.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/lora.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="page-product" data-page="product">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Caffeine home">Caffeine<span class="brand__dot" aria-hidden="true"></span></a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <a href="index.html" data-nav="home">Home</a>
+        <a href="shop.html" data-nav="shop" class="is-active" aria-current="page">Shop</a>
+        <a href="about.html" data-nav="about">About Us</a>
+        <a href="facilities.html" data-nav="facilities">Facilities</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="header-link" data-open-signin>Sign In</button>
+        <span class="header-divider" aria-hidden="true"></span>
+        <button type="button" class="icon-btn" data-open-search aria-label="Search coffees">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.2-3.2"/></svg>
+        </button>
+        <a class="icon-btn" href="cart.html" data-cart-link aria-label="Open cart, empty">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count is-zero" data-cart-count>0</span>
+        </a>
+        <button type="button" class="icon-btn menu-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="product-page">
+      <div class="container">
+        <a class="back-link" href="shop.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          Back to the shop
+        </a>
+
+        <!-- ============ LOADING PLACEHOLDER (hidden once product.js has data) ============ -->
+        <div class="product-layout product-skeleton" id="product-skeleton" aria-hidden="true">
+          <div class="product-gallery">
+            <div class="product-photo"></div>
+          </div>
+          <div class="product-info">
+            <div class="skeleton skeleton--line" style="width:26%;margin-left:0"></div>
+            <div class="skeleton skeleton--line skeleton--headline"></div>
+            <div class="skeleton skeleton--line" style="width:44%;margin-left:0"></div>
+            <div class="skeleton skeleton--line skeleton--chip"></div>
+            <div class="skeleton skeleton--line" style="width:96%;margin-left:0"></div>
+            <div class="skeleton skeleton--line" style="width:90%;margin-left:0"></div>
+            <div class="skeleton skeleton--line" style="width:64%;margin-left:0;margin-bottom:28px"></div>
+            <div class="skeleton skeleton--line" style="width:40%;height:48px;margin-left:0;border-radius:14px"></div>
+            <div class="skeleton skeleton--line" style="width:100%;height:56px;margin:22px 0 0;border-radius:999px"></div>
+          </div>
+        </div>
+
+        <!-- ============ PRODUCT DETAIL (filled in by product.js) ============ -->
+        <div class="product-layout" id="product-content" hidden>
+          <div class="product-gallery">
+            <figure class="product-photo">
+              <img id="product-image" src="assets/images/product-cappuccino.jpg" alt="Freshly made coffee" width="900" height="864">
+              <figcaption class="product-photo__chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21c-4.5-3.5-7-7-7-10.5A7 7 0 0 1 19 9.5C19 14 16.5 17.5 12 21Z"/><path d="M12 21V8"/></svg>
+                Made fresh to order
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="product-info">
+            <div class="product-topline">
+              <div>
+                <span class="eyebrow eyebrow--plain" id="product-category">Coffee</span>
+                <h1 id="product-name">Coffee</h1>
+              </div>
+              <button type="button" class="favorite-btn" id="product-favorite" data-favorite="" data-favorite-name="this coffee" aria-pressed="false" aria-label="Save this coffee to favourites">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21.2l7.8-7.7 1.1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+              </button>
+            </div>
+
+            <div class="product-rating">
+              <span class="stars" id="product-stars" role="img" aria-label="Rated 4.8 out of 5"></span>
+              <strong id="product-rating-value">4.8</strong>
+              <span id="product-reviews">(200 reviews)</span>
+            </div>
+
+            <ul class="product-tags" id="product-tags" aria-label="Flavour notes"></ul>
+
+            <span class="product-section-label">Description</span>
+            <p class="product-description" id="product-description"></p>
+
+            <div class="product-facts">
+              <div class="product-fact"><span>Roast</span><strong id="product-roast">Medium</strong></div>
+              <div class="product-fact"><span>Origin</span><strong id="product-origin">India</strong></div>
+              <div class="product-fact"><span>Served</span><strong id="product-served">Hot</strong></div>
+            </div>
+
+            <!-- Size options: product.js fills this radio group -->
+            <div class="option-group">
+              <div class="option-head">
+                <span class="product-section-label" id="size-label" style="margin-bottom:0">Choose a size</span>
+                <span class="option-hint">Prices update automatically</span>
+              </div>
+              <div class="option-pills" id="size-options" role="radiogroup" aria-labelledby="size-label" style="margin-top:10px"></div>
+            </div>
+
+            <!-- Temperature options: product.js fills this radio group -->
+            <div class="option-group">
+              <div class="option-head">
+                <span class="product-section-label" id="temperature-label" style="margin-bottom:0">Temperature</span>
+                <span class="option-hint" id="temperature-hint"></span>
+              </div>
+              <div class="option-pills" id="temperature-options" role="radiogroup" aria-labelledby="temperature-label" style="margin-top:10px"></div>
+            </div>
+
+            <div class="purchase-row">
+              <div>
+                <span class="product-section-label" id="qty-label">Quantity</span>
+                <div class="qty-stepper" role="group" aria-labelledby="qty-label">
+                  <button type="button" id="qty-decrease" aria-label="Decrease quantity">−</button>
+                  <output id="qty-value" aria-live="polite">1</output>
+                  <button type="button" id="qty-increase" aria-label="Increase quantity">+</button>
+                </div>
+              </div>
+              <div class="total-block">
+                <span class="product-section-label">Total price</span>
+                <strong class="product-total" id="product-total">₹0</strong>
+                <span class="total-breakdown" id="total-breakdown"></span>
+              </div>
+            </div>
+
+            <div class="purchase-actions">
+              <button type="button" class="btn btn--outline btn--lg" id="add-to-cart">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+                Add to Cart
+              </button>
+              <button type="button" class="btn btn--caramel btn--lg" id="buy-now">
+                Buy Now
+                <svg class="btn__arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+            <p class="purchase-note">Demo checkout only — no real payment is taken. Buy Now adds this cup to your bag and opens the demo checkout.</p>
+          </div>
+        </div>
+
+        <!-- ============ ERROR / NOT-FOUND STATE (filled in by product.js) ============ -->
+        <div class="product-state" id="product-error" hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Caffeine home">Caffeine<span class="brand__dot" aria-hidden="true"></span></a>
+          <p>Small-batch roasted coffee, hand-poured with care and served in a room that feels like a second home.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="facilities.html">Facilities</a></li>
+            <li><a href="cart.html">Your Bag</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Visit us</h3>
+          <address class="footer-contact">
+            <span>24, Wood Street<br>Indiranagar, Bengaluru 560025</span>
+            <a href="tel:+918041234567">+91 80 4123 4567</a>
+            <a href="mailto:hello@caffeine.example">hello@caffeine.example</a>
+          </address>
+        </div>
+        <div>
+          <h3 class="footer-heading">Opening hours</h3>
+          <ul class="footer-links">
+            <li>Mon – Fri · 8 AM – 10 PM</li>
+            <li>Saturday · 9 AM – 11 PM</li>
+            <li>Sunday · 9 AM – 11 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2026</span> Caffeine. Brewed with care.</span>
+        <span>Demo project · <a href="assets/CREDITS.md">Image &amp; font credits</a> · No real payments are taken.</span>
+      </div>
+    </div>
+  </footer>
+
+  <noscript>
+    <p class="noscript">Caffeine’s menu, bag and checkout need JavaScript. Please enable JavaScript in your browser to order.</p>
+  </noscript>
+
+  <script src="js/utils.js"></script>
+  <script src="js/static-demo.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/cards.js"></script>
+  <script src="js/transitions.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/product.js"></script>
+  <script>
+    (function () {
+      var year = document.getElementById('footer-year');
+      if (year) year.textContent = String(new Date().getFullYear());
+    })();
+  </script>
+</body>
+</html>

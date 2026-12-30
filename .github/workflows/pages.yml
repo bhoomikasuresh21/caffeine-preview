@@ -1,0 +1,49 @@
+name: Deploy public preview to GitHub Pages
+
+# This workflow publishes the built website to GitHub Pages.
+# It runs whenever the "gh-pages" branch changes (deploy-pages.bat does that)
+# or when you click "Run workflow" in the repository's Actions tab.
+
+on:
+  push:
+    branches: [gh-pages]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Only one deployment at a time; newer ones wait their turn.
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out the built site from the gh-pages branch
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+
+      - name: Export the site files without git metadata
+        run: |
+          mkdir -p _site
+          git archive HEAD | tar -x -C _site
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload the site files
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Facilities | Caffeine</title>
+  <meta name="description" content="Free Wi-Fi, comfortable seating, study spaces, charging points, takeaway service and freshly brewed coffee — everything you need for a comfortable visit to Caffeine.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/lora.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="page-facilities" data-page="facilities">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Caffeine home">Caffeine<span class="brand__dot" aria-hidden="true"></span></a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <a href="index.html" data-nav="home">Home</a>
+        <a href="shop.html" data-nav="shop">Shop</a>
+        <a href="about.html" data-nav="about">About Us</a>
+        <a href="facilities.html" data-nav="facilities" class="is-active" aria-current="page">Facilities</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="header-link" data-open-signin>Sign In</button>
+        <span class="header-divider" aria-hidden="true"></span>
+        <button type="button" class="icon-btn" data-open-search aria-label="Search coffees">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.2-3.2"/></svg>
+        </button>
+        <a class="icon-btn" href="cart.html" data-cart-link aria-label="Open cart, empty">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count is-zero" data-cart-count>0</span>
+        </a>
+        <button type="button" class="icon-btn menu-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= FACILITIES HERO ================= -->
+    <section class="facilities-hero">
+      <div class="container facilities-hero__grid">
+        <div class="facilities-hero__copy" data-reveal>
+          <span class="eyebrow">Come stay a while</span>
+          <h1>A café made for slow mornings and focused afternoons</h1>
+          <p>Whether you are catching up with an old friend, finishing a thesis or simply grabbing a flat white on the way to work, everything at Caffeine is arranged around your comfort. Good coffee is only the beginning.</p>
+          <div class="facilities-hero__actions">
+            <a class="btn btn--dark" href="shop.html">View the menu
+              <svg class="btn__arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--outline" href="#facilities">See all facilities</a>
+          </div>
+        </div>
+
+        <figure class="facilities-photo" data-reveal>
+          <img src="assets/images/facilities-space.jpg" alt="A bright and comfortable seating area inside the Caffeine café" width="900" height="832">
+          <figcaption class="facilities-photo__tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            24, Wood Street · Indiranagar
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= THE SEVEN FACILITIES ================= -->
+    <section class="facilities-section" id="facilities" aria-labelledby="facilities-title">
+      <div class="container">
+        <div class="facilities-intro" data-reveal>
+          <span class="eyebrow">Amenities</span>
+          <h2 id="facilities-title">Everything you need for a comfortable visit</h2>
+          <p>Seven simple things we have thought carefully about, so you do not have to.</p>
+        </div>
+
+        <ul class="facilities-grid">
+          <li class="facility-card" data-reveal>
+            <span class="facility-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9a13 13 0 0 1 18 0M6 12.5a8.5 8.5 0 0 1 12 0M9.2 16a4.2 4.2 0 0 1 5.6 0"/><circle cx="12" cy="19" r="1" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <h3>Free Wi-Fi</h3>
+            <p>Fast, unlimited fibre internet throughout the café. Ask our team for the network name and password — it changes every Monday and is printed on your receipt.</p>
+            <span class="facility-card__meta">Up to 200 Mbps · No password on weekends</span>
+          </li>
+
+          <li class="facility-card" data-reveal>
+            <span class="facility-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11V7a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v4"/><path d="M4 11a2 2 0 0 1 4 0v2h8v-2a2 2 0 0 1 4 0v6h-2v2H6v-2H4v-6Z"/><path d="M8 15h8"/></svg>
+            </span>
+            <h3>Comfortable seating</h3>
+            <p>Cushioned armchairs, window benches and sturdy oak sharing tables. Every seat has breathing room, and we never rush you off after you have finished your cup.</p>
+            <span class="facility-card__meta">32 seats · Indoor &amp; courtyard</span>
+          </li>
+
+          <li class="facility-card" data-reveal>
+            <span class="facility-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H4z"/><path d="M2 19h20M9 19l.8-3h4.4l.8 3"/><path d="M8 9h8"/></svg>
+            </span>
+            <h3>Study and work spaces</h3>
+            <p>A dedicated quiet room with six individual desks and soft task lighting, plus a larger table for group projects. Whiteboards and markers are available on request.</p>
+            <span class="facility-card__meta">Quiet room · Weekdays from 8 AM</span>
+          </li>
+
+          <li class="facility-card" data-reveal>
+            <span class="facility-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h13v5a5 5 0 0 1-5 5h-3a5 5 0 0 1-5-5V9Z"/><path d="M17 10h1.4a2.5 2.5 0 0 1 0 5H17M8 5c0 1 1 1 1 2M12 4c0 1 1 1 1 2"/><path d="M8 22h5"/></svg>
+            </span>
+            <h3>Freshly brewed coffee</h3>
+            <p>Beans roasted on Monday are ground to order for every cup. Espresso, pour-over, cold brew and our nine signature drinks are all made at the bar in front of you.</p>
+            <span class="facility-card__meta">Roasted weekly · Ground to order</span>
+          </li>
+
+          <li class="facility-card" data-reveal>
+            <span class="facility-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/><path d="M9 12h6"/></svg>
+            </span>
+            <h3>Takeaway service</h3>
+            <p>Short on time? Order at the counter or use our demo checkout and choose takeaway at pickup. Drinks are packed in leak-proof, compostable cups with heat sleeves.</p>
+            <span class="facility-card__meta">Ready in 5–8 minutes</span>
+          </li>
+
+          <li class="facility-card" data-reveal>
+            <span class="facility-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3 5 13h6l-1 8 9-11h-6l0-7Z"/></svg>
+            </span>
+            <h3>Charging points</h3>
+            <p>Universal plug sockets and USB-C ports at every table and beside every armchair. Loan cables for Android and iPhone are kept behind the counter — just ask.</p>
+            <span class="facility-card__meta">Every seat · USB-C &amp; universal</span>
+          </li>
+
+          <li class="facility-card" data-reveal>
+            <span class="facility-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.6 3 8.3 7 10 4-1.7 7-5.4 7-10V6l-7-3Z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>
+            </span>
+            <h3>Hygienic environment</h3>
+            <p>Tables are sanitised after every guest, the bar is deep-cleaned each morning, and our team follows a daily hygiene checklist. Filtered water and clean glassware, always.</p>
+            <span class="facility-card__meta">Cleaned hourly · FSSAI certified kitchen</span>
+          </li>
+        </ul>
+
+        <!-- ================= MORE INFO ================= -->
+        <div class="facilities-info">
+          <div class="facilities-info__card" data-reveal>
+            <span class="eyebrow">Plan your visit</span>
+            <h3>Opening hours</h3>
+            <ul class="hours-list">
+              <li class="hours-row"><span>Monday – Friday</span><span>8:00 AM – 10:00 PM</span></li>
+              <li class="hours-row"><span>Saturday</span><span>9:00 AM – 11:00 PM</span></li>
+              <li class="hours-row"><span>Sunday</span><span>9:00 AM – 11:00 PM</span></li>
+            </ul>
+            <p class="section-copy" style="font-size:0.86rem">The quiet work room is available from 8:00 AM on weekdays and from 9:00 AM on weekends. Last orders are taken 30 minutes before closing.</p>
+          </div>
+
+          <div class="facilities-info__card facilities-info__card--dark" data-reveal>
+            <span class="eyebrow eyebrow--light">A few gentle notes</span>
+            <h3>House rules</h3>
+            <ul class="house-rules">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+                Laptops, books and sketchpads are always welcome. During busy weekend afternoons we may ask you to share a larger table.
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+                Please take calls in the courtyard or use headphones for video meetings, so the quiet room stays quiet.
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+                Outside food and drinks are not permitted, except for birthday cakes by prior arrangement.
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+                Well-behaved pets are welcome in the courtyard, where we keep a water bowl for them.
+              </li>
+            </ul>
+            <a class="btn btn--light" href="shop.html">Order ahead
+              <svg class="btn__arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Caffeine home">Caffeine<span class="brand__dot" aria-hidden="true"></span></a>
+          <p>Small-batch roasted coffee, hand-poured with care and served in a room that feels like a second home.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="facilities.html">Facilities</a></li>
+            <li><a href="cart.html">Your Bag</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Visit us</h3>
+          <address class="footer-contact">
+            <span>24, Wood Street<br>Indiranagar, Bengaluru 560025</span>
+            <a href="tel:+918041234567">+91 80 4123 4567</a>
+            <a href="mailto:hello@caffeine.example">hello@caffeine.example</a>
+          </address>
+        </div>
+        <div>
+          <h3 class="footer-heading">Opening hours</h3>
+          <ul class="footer-links">
+            <li>Mon – Fri · 8 AM – 10 PM</li>
+            <li>Saturday · 9 AM – 11 PM</li>
+            <li>Sunday · 9 AM – 11 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2026</span> Caffeine. Brewed with care.</span>
+        <span>Demo project · <a href="assets/CREDITS.md">Image &amp; font credits</a> · No real payments are taken.</span>
+      </div>
+    </div>
+  </footer>
+
+  <noscript>
+    <p class="noscript">Caffeine’s menu, bag and checkout need JavaScript. Please enable JavaScript in your browser to order.</p>
+  </noscript>
+
+  <script src="js/utils.js"></script>
+  <script src="js/static-demo.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/cards.js"></script>
+  <script src="js/transitions.js"></script>
+  <script src="js/ui.js"></script>
+  <script>
+    (function () {
+      var year = document.getElementById('footer-year');
+      if (year) year.textContent = String(new Date().getFullYear());
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Caffeine">
+  <rect width="64" height="64" rx="16" fill="#2C1B12"/>
+  <path d="M32 12c12 0 20 8 20 19 0 12-9 21-20 21S12 43 12 31c0-11 8-19 20-19Z" fill="#B77A3B"/>
+  <path d="M35 13c-9 9-11 24-3 38" fill="none" stroke="#F3E8D5" stroke-width="3" stroke-linecap="round"/>
+</svg>
